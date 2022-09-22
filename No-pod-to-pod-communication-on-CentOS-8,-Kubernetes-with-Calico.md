@@ -20,6 +20,7 @@ nftables 설정으로서, **"calico-node" DaemonSet에서 환경 변수 FELIX_IP
 <br>
 
 ### 솔루션
+---
 
 따라서 해결 과정은 다음과 같다.
 
@@ -33,4 +34,5 @@ nftables 설정으로서, **"calico-node" DaemonSet에서 환경 변수 FELIX_IP
 <br>
 
 ### 참고
+---
 + https://mihail-milev.medium.com/no-pod-to-pod-communication-on-centos-8-kubernetes-with-calico-56d694d2a6f4
