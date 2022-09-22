@@ -25,7 +25,7 @@ nftables 설정으로서, **"calico-node" DaemonSet에서 환경 변수 FELIX_IP
 
 1. **sudo vim /etc/modprobe.d/10-blacklist-iptables.conf** 파일을 생성하여 **blacklist ip_tables**를 입력하고 저장한다
 2. **sudo dracut -f**
-3. 노드 재부팅 (**reboot**)
+3. 노드 재부팅 (**sudo reboot**)
 4. "calico-node" 데몬 셋에서 컨테이너 환경변수(env)를 추가한다(**$CALICO_INSTALL_PATH/calico.yaml**에서 **"calico-node"이름의 DaemonSet**을 찾아서 env 섹션에서 환경 변수 추가)
 >   - name: FELIX_IPTABLESBACKEND
 >   - value: NFT
