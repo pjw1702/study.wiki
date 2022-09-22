@@ -10,7 +10,7 @@ Rhel 8이나 CentOS 8 운영체제에서 Calico CNI를 사용하여 쿠버네티
 
 위와 같은 에러는 **kube-proxy가 iptables 1.8 버전 이상과 호환되지 않아서** 발생하는 에러이다. <br>
 쿠버네티스의 컨트롤 플레인 컴포넌트인 kube-proxy는 쿠버네티스 클러스터의 모든 네트워크 규칙 및 내/외부적인 통신 아키텍처를 담당한다. <br>
-하지만 kube-proxy는 기본적으로 Linux의 네트워크 규칙 시스템인 iptables를 이용하여 네트워크를 제어하도록 설정되어 있는데, 네트워크 설정을 **iptables 대신 "nftables"를 사용하도록 설정**하면 해결할 수 있다.
+하지만 kube-proxy는 기본적으로 Linux의 네트워크 규칙 제어 시스템인 iptables를 이용하여 네트워크를 제어하도록 설정되어 있는데, 네트워크 설정을 **iptables 대신 "nftables"를 사용하도록 설정**하면 해결할 수 있다.
 
 <br>
 
