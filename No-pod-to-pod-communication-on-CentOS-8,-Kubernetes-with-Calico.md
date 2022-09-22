@@ -20,7 +20,7 @@ nftables 설정으로서, **"calico-node" DaemonSet에서 환경 변수 FELIX_IP
 <br>
 
 ## 솔루션
-
+<br>
 따라서 해결 과정은 다음과 같다.
 
 1. **sudo vim /etc/modprobe.d/10-blacklist-iptables.conf** 파일을 생성하여 **blacklist ip_tables**를 입력하고 저장한다
