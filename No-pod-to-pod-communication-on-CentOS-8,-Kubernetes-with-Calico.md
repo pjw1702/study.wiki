@@ -30,4 +30,5 @@ nftables 설정으로서, **"calico-node" DaemonSet에서 환경 변수 FELIX_IP
 >   - name: FELIX_IPTABLESBACKEND
 >   - value: NFT
 
-
+## 참고
+https://mihail-milev.medium.com/no-pod-to-pod-communication-on-centos-8-kubernetes-with-calico-56d694d2a6f4
